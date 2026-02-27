@@ -1,0 +1,104 @@
+CRITICAL - 2026-02-27 01:04:29 --> Class "App\Models\AreaModel" not found
+#0 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(809): App\Controllers\Area->__construct()
+#1 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#2 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\Users\angel\Videos\Ukk-Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\Users\angel\Videos\Ukk-Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Users\\angel\\...')
+#5 {main}
+CRITICAL - 2026-02-27 02:21:02 --> Class "App\Models\UserModel" not found
+#0 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(809): App\Controllers\Kendaraan->__construct()
+#1 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(410): CodeIgniter\CodeIgniter->createController()
+#2 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#3 C:\Users\angel\Videos\Ukk-Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#4 C:\Users\angel\Videos\Ukk-Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Users\\angel\\...')
+#5 {main}
+CRITICAL - 2026-02-27 04:02:26 --> Invalid file: parkir/struk_masuk.php
+#0 C:\Users\angel\Videos\Ukk-Parkir\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('parkir/struk_ma...')
+#1 C:\Users\angel\Videos\Ukk-Parkir\system\Common.php(1089): CodeIgniter\View\View->render('parkir/struk_ma...', Array, true)
+#2 C:\Users\angel\Videos\Ukk-Parkir\app\Controllers\Parkir.php(327): view('parkir/struk_ma...', Array)
+#3 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(832): App\Controllers\Parkir->strukMasuk('5')
+#4 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Parkir))
+#5 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\Users\angel\Videos\Ukk-Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 C:\Users\angel\Videos\Ukk-Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Users\\angel\\...')
+#8 {main}
+CRITICAL - 2026-02-27 04:16:20 --> Invalid file: layout/template.php
+#0 C:\Users\angel\Videos\Ukk-Parkir\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/template...')
+#1 C:\Users\angel\Videos\Ukk-Parkir\system\View\View.php(226): CodeIgniter\View\View->render('layout/template', Array, true)
+#2 C:\Users\angel\Videos\Ukk-Parkir\system\Common.php(1089): CodeIgniter\View\View->render('parkir/masuk', Array, true)
+#3 C:\Users\angel\Videos\Ukk-Parkir\app\Controllers\Parkir.php(28): view('parkir/masuk', Array)
+#4 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(832): App\Controllers\Parkir->masukForm()
+#5 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Parkir))
+#6 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\Users\angel\Videos\Ukk-Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#8 C:\Users\angel\Videos\Ukk-Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Users\\angel\\...')
+#9 {main}
+CRITICAL - 2026-02-27 04:20:29 --> Undefined array key "id"
+#0 C:\Users\angel\Videos\Ukk-Parkir\app\Views\Parkir\pembayaran.php(16): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\Users\\angel\\...', 16)
+#1 C:\Users\angel\Videos\Ukk-Parkir\system\View\View.php(210): include('C:\\Users\\angel\\...')
+#2 C:\Users\angel\Videos\Ukk-Parkir\system\View\View.php(213): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#3 C:\Users\angel\Videos\Ukk-Parkir\system\Common.php(1089): CodeIgniter\View\View->render('parkir/pembayar...', Array, true)
+#4 C:\Users\angel\Videos\Ukk-Parkir\app\Controllers\Parkir.php(267): view('parkir/pembayar...', Array)
+#5 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(832): App\Controllers\Parkir->prosesKeluar()
+#6 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Parkir))
+#7 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\Users\angel\Videos\Ukk-Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#9 C:\Users\angel\Videos\Ukk-Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Users\\angel\\...')
+#10 {main}
+CRITICAL - 2026-02-27 04:23:04 --> Undefined array key "id"
+#0 C:\Users\angel\Videos\Ukk-Parkir\app\Controllers\Parkir.php(304): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\Users\\angel\\...', 304)
+#1 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(832): App\Controllers\Parkir->selesaiBayar('6')
+#2 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Parkir))
+#3 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\Users\angel\Videos\Ukk-Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\Users\angel\Videos\Ukk-Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Users\\angel\\...')
+#6 {main}
+CRITICAL - 2026-02-27 04:23:36 --> Undefined array key "id"
+#0 C:\Users\angel\Videos\Ukk-Parkir\app\Controllers\Parkir.php(317): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array...', 'C:\\Users\\angel\\...', 317)
+#1 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(832): App\Controllers\Parkir->selesaiBayar('6')
+#2 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Parkir))
+#3 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#4 C:\Users\angel\Videos\Ukk-Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#5 C:\Users\angel\Videos\Ukk-Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Users\\angel\\...')
+#6 {main}
+CRITICAL - 2026-02-27 06:04:57 --> Invalid file: laporan/index.php
+#0 C:\Users\angel\Videos\Ukk-Parkir\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('laporan/index.p...')
+#1 C:\Users\angel\Videos\Ukk-Parkir\system\Common.php(1089): CodeIgniter\View\View->render('laporan/index', Array, true)
+#2 C:\Users\angel\Videos\Ukk-Parkir\app\Controllers\Laporan.php(18): view('laporan/index')
+#3 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(832): App\Controllers\Laporan->index()
+#4 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+#5 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\Users\angel\Videos\Ukk-Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 C:\Users\angel\Videos\Ukk-Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Users\\angel\\...')
+#8 {main}
+CRITICAL - 2026-02-27 06:06:39 --> Invalid file: laporan/index.php
+#0 C:\Users\angel\Videos\Ukk-Parkir\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('laporan/index.p...')
+#1 C:\Users\angel\Videos\Ukk-Parkir\system\Common.php(1089): CodeIgniter\View\View->render('laporan/index', Array, true)
+#2 C:\Users\angel\Videos\Ukk-Parkir\app\Controllers\Laporan.php(18): view('laporan/index')
+#3 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(832): App\Controllers\Laporan->index()
+#4 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+#5 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\Users\angel\Videos\Ukk-Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 C:\Users\angel\Videos\Ukk-Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Users\\angel\\...')
+#8 {main}
+CRITICAL - 2026-02-27 06:10:59 --> Invalid file: laporan/pdf.php
+#0 C:\Users\angel\Videos\Ukk-Parkir\system\View\View.php(198): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('laporan/pdf.php')
+#1 C:\Users\angel\Videos\Ukk-Parkir\system\Common.php(1089): CodeIgniter\View\View->render('laporan/pdf', Array, true)
+#2 C:\Users\angel\Videos\Ukk-Parkir\app\Controllers\Laporan.php(49): view('laporan/pdf', Array)
+#3 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(832): App\Controllers\Laporan->exportPdf()
+#4 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Laporan))
+#5 C:\Users\angel\Videos\Ukk-Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\Users\angel\Videos\Ukk-Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#7 C:\Users\angel\Videos\Ukk-Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Users\\angel\\...')
+#8 {main}
+ERROR - 2026-02-27 08:32:01 --> Cannot delete or update a parent row: a foreign key constraint fails (`ukk_parkir`.`tb_parkir`, CONSTRAINT `tb_parkir_ibfk_1` FOREIGN KEY (`id_kendaraan`) REFERENCES `tb_kendaraan` (`id_kendaraan`))
+ERROR - 2026-02-27 08:32:19 --> Unknown column 'tb_kendaraan.deleted_at' in 'where clause'
+CRITICAL - 2026-02-27 08:32:19 --> Call to a member function getResult() on bool
+#0 C:\Foto 2020\Ukk-Parkir\Ukk-Parkir\system\BaseModel.php(584): CodeIgniter\Model->doFindAll(0, 0)
+#1 C:\Foto 2020\Ukk-Parkir\Ukk-Parkir\app\Controllers\Kendaraan.php(101): CodeIgniter\BaseModel->findAll()
+#2 C:\Foto 2020\Ukk-Parkir\Ukk-Parkir\system\CodeIgniter.php(832): App\Controllers\Kendaraan->trash()
+#3 C:\Foto 2020\Ukk-Parkir\Ukk-Parkir\system\CodeIgniter.php(419): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kendaraan))
+#4 C:\Foto 2020\Ukk-Parkir\Ukk-Parkir\system\CodeIgniter.php(326): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#5 C:\Foto 2020\Ukk-Parkir\Ukk-Parkir\public\index.php(37): CodeIgniter\CodeIgniter->run()
+#6 C:\Foto 2020\Ukk-Parkir\Ukk-Parkir\system\Commands\Server\rewrite.php(43): require_once('C:\\Foto 2020\\Uk...')
+#7 {main}
